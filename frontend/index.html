@@ -1,0 +1,79 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartLoad - Load Balancer Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>SmartLoad</h1>
+        <p>HTTP Load Balancer Monitoring Dashboard</p>
+        <span id="systemStatus">Connecting...</span>
+    </header>
+
+    <main>
+
+        <section class="summary">
+            <div class="card">
+                <h3>Total Requests</h3>
+                <p id="totalRequests">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Active Servers</h3>
+                <p id="activeServers">0 / 3</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Backend Server Status</h2>
+
+            <div class="servers">
+
+                <div class="server-card">
+                    <h3>Server A</h3>
+                    <p id="statusA">Checking...</p>
+                    <p>Requests: <strong id="countA">0</strong></p>
+                </div>
+
+                <div class="server-card">
+                    <h3>Server B</h3>
+                    <p id="statusB">Checking...</p>
+                    <p>Requests: <strong id="countB">0</strong></p>
+                </div>
+
+                <div class="server-card">
+                    <h3>Server C</h3>
+                    <p id="statusC">Checking...</p>
+                    <p>Requests: <strong id="countC">0</strong></p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="actions">
+            <h2>Load Balancer Control</h2>
+            <button id="testButton">Send Test Request</button>
+            <p id="responseMessage">Ready to send requests.</p>
+        </section>
+
+        <section>
+            <h2>Activity Log</h2>
+            <div id="activityLog">
+                <p>Dashboard initialized.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>SmartLoad | Java-Based HTTP Load Balancer</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
